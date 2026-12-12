@@ -1,0 +1,3 @@
+C:/Users/misha/Downloads/DX12Box/DX12Box/build/CMakeFiles/DX12Box.dir
+C:/Users/misha/Downloads/DX12Box/DX12Box/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/misha/Downloads/DX12Box/DX12Box/build/CMakeFiles/ZERO_CHECK.dir
